@@ -1,0 +1,35 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="SiteMaster.master.cs" Inherits="WebApp_Firebase.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth-compat.js"></script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <script>
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyA4i37NyUQ1hb6i9zNFEsNHA0-LPiHn5Ww",
+            authDomain: "webapp-b6795.firebaseapp.com",
+            projectId: "webapp-b6795",
+            storageBucket: "webapp-b6795.firebasestorage.app",
+            messagingSenderId: "315632473201",
+            appId: "1:315632473201:web:f401f6bf798344dbb0f7d0"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+    </script>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+    
+</body>
+</html>
